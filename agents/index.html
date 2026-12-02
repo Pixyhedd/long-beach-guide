@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neighborhood Guide Prompt for Agents | The Whipple Group</title>
+<meta name="description" content="The exact Claude prompt Beatrix Whipple used to build her interactive Long Beach neighborhood guide. Build one for your own market.">
+<meta property="og:title" content="Build a neighborhood guide like this one">
+<meta property="og:description" content="The exact Claude prompt behind guide.thewhipplegroup.com.">
+<meta property="og:image" content="https://guide.thewhipplegroup.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f6f7f5;--card:#fff;--ink:#1b2220;--muted:#4a5451;--line:#dfe3e0;--accent:#eb6834}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#161918;--card:#1e2221;--ink:#eef0ee;--muted:#bfc6c3;--line:#323836;--accent:#d95926}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,5vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:0 auto}
+.eb{font:500 13px/18px Jost,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+h1{font:600 clamp(32px,5.5vw,48px)/1.05 Jost,"Avenir Next",Arial,sans-serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.lede{font-size:18px;color:var(--muted);margin:0 0 22px;max-width:62ch}
+.lede a,.note a{color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(18px,3vw,30px)}
+.formcard{padding:0;overflow:hidden}
+.leadframe{width:100%;height:min(1100px,150vh);border:0;display:block;background:#fff}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
+h2{font:600 26px/1.15 Jost,Arial,sans-serif;margin:0}
+button{font:600 16px/20px "Public Sans",Arial,sans-serif;background:var(--accent);color:#fff;border:0;border-radius:6px;padding:13px 22px;cursor:pointer;min-height:44px}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#prompt{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 "Public Sans",Arial,sans-serif;margin:0}
+.fill{background:color-mix(in srgb,var(--accent) 18%,transparent);border-radius:3px;padding:0 3px}
+.ok{color:var(--muted);font-size:14px;min-height:20px;margin-top:6px;text-align:right}
+ul{margin:0;padding-left:20px;color:var(--muted)}li{margin-bottom:6px}
+h3{font:600 20px/1.2 Jost,Arial,sans-serif;margin:28px 0 8px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+footer{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="band"><div class="wrap">
+  <p class="eb">The Whipple Group · For agents</p>
+  <h1>Build a neighborhood guide like mine</h1>
+  <p class="lede">Every neighborhood on one map, homes for sale that refresh every morning, and all your videos and blog posts in the right place. See the finished version at <a href="https://guide.thewhipplegroup.com/" target="_blank" rel="noopener">guide.thewhipplegroup.com</a>, then grab the exact prompt I used with Claude to build it.</p>
+
+  <section id="gate">
+    <div class="card formcard"><iframe class="leadframe" id="gframe" title="Get the neighborhood guide prompt" src="https://followupace.com/f/d84702ec24304be27e04dd54?u=1"></iframe></div>
+    <p class="note">The prompt appears right here as soon as you submit. Trouble with the form? Email beatrix@thewhipplegroup.com.</p>
+  </section>
+
+  <section id="unlocked" hidden>
+    <div class="top">
+      <h2>Your prompt</h2>
+      <div><button id="copy" type="button">Copy prompt</button><div class="ok" id="ok" aria-live="polite"></div></div>
+    </div>
+    <div class="card"><pre id="prompt">I'm a real estate agent in <span class="fill">[CITY, STATE]</span>. Build me an interactive neighborhood guide I can send to clients, offer in my YouTube videos, and use as a lead magnet. Make it map-first, mobile-friendly, and written for buyers new to the area. Use my content and voice, but keep it general rather than salesy.
+
+My sources:
+- My website / existing relocation guide: <span class="fill">[URL]</span>
+- My YouTube channel: <span class="fill">[URL]</span>
+- My blog: <span class="fill">[URL]</span>
+- Any custom Google Maps I've made: <span class="fill">[URLs]</span>
+- My CRM: <span class="fill">[Follow Up Boss / other]</span>, and my lead form or CRM signup link if I have one: <span class="fill">[URL]</span>
+
+What I want:
+1. A map of <span class="fill">[CITY]</span> split into its distinct residential neighborhoods with no gaps. Label landmarks like the airport, university, big parks and the port, so nothing looks blank.
+2. Tap a neighborhood to open a panel with: a short description of what it's like to live there, typical home prices, and every video, blog post and local business feature I've made about that area or businesses in it.
+3. A second map view showing current homes for sale as pins, with filters for home type (house / condo-townhome), price range and bedrooms. Base the price ranges on real asking prices for each neighborhood, not guesses.
+4. Set up a daily scheduled task that refreshes the listings every morning.
+5. A short "compare neighborhoods" section and a "what <span class="fill">[a typical budget]</span> buys you" section.
+6. A registration wall that appears after someone opens 3 neighborhoods, using my lead form so sign-ups go straight into my CRM. Once they register, it stays unlocked on their device. Give me a separate link that skips the wall for my existing clients.
+7. In my CRM, tag every guide lead by their move timeline (next 3 months, 3–6 months, 6–12 months, just researching) and enroll them in a follow-up action plan with emails, texts and call tasks over about 60 days. Show me the plan to approve before you build it.
+
+Then help me publish it as a real website on my own subdomain (for example guide.mydomain.com). Walk me through each step I have to do myself, and do the rest for me.
+
+Before you start, look through my content and list the neighborhoods you plan to use so I can correct them. Ask me anything you need along the way.</pre></div>
+    <h3>Before you start</h3>
+    <ul>
+      <li>Find out who controls your domain settings. If your website company does, you'll email their support to add one record.</li>
+      <li>Steps 6 and 7 are easiest with Follow Up Boss and a FollowUpAce form. Other CRMs work, but setup looks different.</li>
+      <li>Got clients heading to Long Beach or anywhere in Southern California? I'd love to take care of them.</li>
+    </ul>
+  </section>
+</div></div>
+<div class="band" style="padding-block:0 32px"><div class="wrap"><footer>Beatrix Whipple · The Whipple Group · Keller Williams Pacific Estates · DRE #01355505</footer></div></div>
+<script>
+{
+  const KEY="lbg_agent_prompt_v1",gate=document.getElementById("gate"),un=document.getElementById("unlocked"),fr=document.getElementById("gframe");
+  let ok=false;try{ok=localStorage.getItem(KEY)==="1"}catch(e){}
+  try{if(/[?&](registered|vip)=1\b/.test(location.search))ok=true}catch(e){}
+  function unlock(){try{localStorage.setItem(KEY,"1")}catch(e){};gate.hidden=true;un.hidden=false;un.scrollIntoView({block:"start"})}
+  if(ok){gate.hidden=true;un.hidden=false}
+  let maxH=0;
+  window.addEventListener("resize",()=>{maxH=0});
+  window.addEventListener("message",e=>{
+    if(e.source!==fr.contentWindow||!e.data||e.data.type!=="ace-form-height")return;
+    const h=+e.data.h||0;if(h>maxH)maxH=h;else if(maxH>fr.clientHeight*0.5&&h<maxH*0.8&&un.hidden)setTimeout(unlock,1800);
+  });
+  const p=document.getElementById("prompt"),msg=document.getElementById("ok");
+  document.getElementById("copy").addEventListener("click",()=>{
+    const sel=()=>{const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r);msg.textContent="Selected. Press Cmd+C (or Ctrl+C) to copy."};
+    try{navigator.clipboard.writeText(p.innerText).then(()=>{msg.textContent="Copied."},sel)}catch(e){sel()}
+  });
+}
+</script>
+</body>
+</html>
